@@ -1,0 +1,4 @@
+interface:
+  display_name: "MIDI 编曲与变拍"
+  short_description: "为乐器轨规划 MIDI 片段、音符、控制器、变拍和批量编辑 · Sonic Vein Studio"
+  default_prompt: "$sonicvein-arranger 在练习副本规划四小节钢琴动机，先给音符表和事务预检，暂不提交。"

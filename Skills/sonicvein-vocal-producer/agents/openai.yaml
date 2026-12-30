@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 人声与演奏"
+  short_description: "校对 AI 歌词、音素与音高，调整表情、演奏技法和生成范围 · Sonic Vein Studio"
+  default_prompt: "$sonicvein-vocal-producer 只预览把“清风”分给已确认的两个音，报告分字、覆盖风险和缺失信息。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "工程核对与会话管理"
+  short_description: "清点工程与选择，定位段落、整理轨道或处理任务和编辑历史 · Sonic Vein Studio"
+  default_prompt: "$sonicvein-session-guide 只读列出前五轨和第 25 小节前后的标记，遇到重名轨分别说明。"

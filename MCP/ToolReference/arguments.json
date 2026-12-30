@@ -1,0 +1,535 @@
+{
+  "studio.begin_control": {
+    "clientName": "Score Desk"
+  },
+  "studio.keep_control_alive": {
+    "controlId": "K"
+  },
+  "studio.end_control": {
+    "controlId": "K"
+  },
+  "studio.get_status": {
+    "controlId": "K"
+  },
+  "studio.list_tracks": {
+    "controlId": "K",
+    "offset": 0,
+    "limit": 20
+  },
+  "studio.get_track_details": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T"
+  },
+  "studio.get_timeline_summary": {
+    "controlId": "K",
+    "startBar": 1,
+    "barCount": 8
+  },
+  "studio.transport": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "action": "locate",
+    "bar": 5
+  },
+  "studio.create_track": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "request": {
+      "role": "midi",
+      "count": 1,
+      "name": "Sketch"
+    }
+  },
+  "studio.rename_track": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "expectedName": "Sketch",
+    "name": "Verse"
+  },
+  "studio.add_marker": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "name": "Verse",
+    "bar": 5,
+    "beat": 1
+  },
+  "studio.get_selection": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "scope": "clips",
+    "limit": 20
+  },
+  "studio.set_selection": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "selection": {
+      "scope": "tracks",
+      "trackIds": [
+        "T"
+      ],
+      "focusId": "T"
+    }
+  },
+  "studio.edit_clips": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "edit": {
+      "action": "copy",
+      "anchorClipId": "C",
+      "clipIds": [
+        "C"
+      ],
+      "targetTrackId": "T",
+      "startNanoseconds": 4000000000,
+      "followGroups": false
+    }
+  },
+  "studio.undo": {
+    "controlId": "K",
+    "projectEpoch": "P"
+  },
+  "studio.redo": {
+    "controlId": "K",
+    "projectEpoch": "P"
+  },
+  "studio.create_midi_clip": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "startTick": 0,
+    "endTick": 1920,
+    "name": "Phrase"
+  },
+  "studio.list_midi_notes": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "clipId": "C",
+    "firstTick": 0,
+    "lastTick": 1920,
+    "offset": 0,
+    "limit": 50
+  },
+  "studio.edit_midi_notes": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "clipId": "C",
+    "edits": [
+      {
+        "kind": "add",
+        "startTick": 0,
+        "durationTicks": 240,
+        "channel": 0,
+        "pitch": 60,
+        "velocity": 88,
+        "releaseVelocity": 48,
+        "muted": false
+      }
+    ]
+  },
+  "studio.list_midi_cc": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "clipId": "C",
+    "controller": 1,
+    "firstTick": 0,
+    "lastTick": 1920,
+    "limit": 50
+  },
+  "studio.edit_midi_cc": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "clipId": "C",
+    "controller": 1,
+    "edits": [
+      {
+        "kind": "add",
+        "channel": 0,
+        "sourceTick": 240,
+        "value": 64,
+        "shape": {
+          "kind": "linear"
+        }
+      }
+    ]
+  },
+  "studio.set_tempo": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "bpm": 96
+  },
+  "studio.edit_tempo_map": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "edits": [
+      {
+        "kind": "upsert",
+        "projectTick": 1920,
+        "bpm": 104
+      }
+    ]
+  },
+  "studio.edit_time_signatures": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "edits": [
+      {
+        "kind": "upsert",
+        "projectTick": 3840,
+        "numerator": 3,
+        "denominator": 4
+      }
+    ]
+  },
+  "studio.begin_transaction": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7
+  },
+  "studio.apply_edits": {
+    "controlId": "K",
+    "transactionId": 5,
+    "steps": [
+      {
+        "id": 1,
+        "kind": "create_tracks",
+        "role": "midi",
+        "count": 1,
+        "name": "Intro"
+      },
+      {
+        "id": 2,
+        "kind": "create_midi_clip",
+        "track": {
+          "step": 1,
+          "index": 0
+        },
+        "startTick": 0,
+        "endTick": 1920
+      }
+    ]
+  },
+  "studio.validate_edits": {
+    "controlId": "K",
+    "transactionId": 5,
+    "limit": 20
+  },
+  "studio.commit_transaction": {
+    "controlId": "K",
+    "transactionId": 5
+  },
+  "studio.rollback_transaction": {
+    "controlId": "K",
+    "transactionId": 5
+  },
+  "studio.get_operation_status": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "operationId": "O",
+    "entityLimit": 16
+  },
+  "studio.cancel_operation": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "operationId": "O"
+  },
+  "studio.import_midi": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "paths": [
+      "/Scores/intro.mid"
+    ],
+    "layout": "separate_tracks",
+    "destination": "instrument",
+    "positionNanoseconds": 0,
+    "useFileTiming": false
+  },
+  "studio.import_audio": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "paths": [
+      "/Takes/vocal.wav"
+    ],
+    "positionNanoseconds": 2000000000,
+    "layout": "separate_tracks",
+    "storage": "copy",
+    "channelPolicy": "infer_mono_stereo",
+    "encoding": "pcm24"
+  },
+  "studio.analyze_audio": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "clipId": "C"
+  },
+  "studio.get_waveform": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "clipId": "C",
+    "channel": 0,
+    "firstNanosecond": 0,
+    "lastNanosecond": 1000000000,
+    "columns": 256
+  },
+  "studio.get_metering": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "limit": 16
+  },
+  "studio.list_plugins": {
+    "controlId": "K",
+    "limit": 32
+  },
+  "studio.load_instrument": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "catalogRevision": 4,
+    "classId": "I",
+    "format": "vst3",
+    "expectedEmpty": true
+  },
+  "studio.insert_effect": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "catalogRevision": 4,
+    "classId": "E",
+    "format": "svx",
+    "slot": 0,
+    "expectedEmpty": true
+  },
+  "studio.list_plugin_parameters": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "kind": "effect",
+    "trackId": "T",
+    "instanceId": "I",
+    "slot": 0,
+    "limit": 32
+  },
+  "studio.set_plugin_parameters": {
+    "controlId": "K",
+    "observationId": 3,
+    "changes": [
+      {
+        "keyHex": "00000001",
+        "normalizedValue": 0.35
+      }
+    ]
+  },
+  "studio.set_track_mix": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "edit": {
+      "action": "gain",
+      "decibels": -3
+    },
+    "followGroups": false
+  },
+  "studio.edit_automation": {
+    "controlId": "K",
+    "action": "observe",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "kind": "gain"
+  },
+  "studio.set_voice_library": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "action": "set",
+    "trackId": "T",
+    "packageDigest": "D",
+    "instrumentId": "I",
+    "instrumentVersion": "V",
+    "factoryPresetId": "F"
+  },
+  "studio.set_lyrics": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "action": "preview",
+    "clipId": "C",
+    "mode": "assign",
+    "targetMode": "explicit",
+    "notes": [
+      "N1",
+      "N2"
+    ],
+    "text": "清风",
+    "language": "zh",
+    "phonemeSet": "S"
+  },
+  "studio.edit_phonemes": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "action": "preview",
+    "clipId": "C",
+    "notes": [
+      "N1"
+    ],
+    "language": "zh",
+    "phonemeSet": "S",
+    "phonemes": [
+      {
+        "symbol": "a",
+        "startTick": 0,
+        "endTick": 120
+      }
+    ]
+  },
+  "studio.edit_pitch_curve": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "action": "replace",
+    "trackId": "T",
+    "clipId": "C",
+    "noteId": "N",
+    "namespaceId": "NS",
+    "symbolId": "Pitch",
+    "scope": "definition",
+    "shape": "linear",
+    "points": [
+      {
+        "tick": 0,
+        "value": 440
+      },
+      {
+        "tick": 120,
+        "value": 442
+      }
+    ]
+  },
+  "studio.edit_vocal_expression": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "action": "replace",
+    "trackId": "T",
+    "clipId": "C",
+    "namespaceId": "NS",
+    "symbolId": "Dynamics",
+    "shape": "linear",
+    "points": [
+      {
+        "tick": 0,
+        "value": 0.4
+      },
+      {
+        "tick": 240,
+        "value": 0.6
+      }
+    ]
+  },
+  "studio.set_instrument_articulation": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "clipId": "C",
+    "notes": [
+      "N1",
+      "N2"
+    ],
+    "keys": [
+      "short"
+    ]
+  },
+  "studio.render_ai_voice": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "firstNanosecond": 0,
+    "lastNanosecond": 4000000000
+  },
+  "studio.render_ai_instrument": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "trackId": "T",
+    "firstNanosecond": 1000000000,
+    "lastNanosecond": 5000000000
+  },
+  "studio.render_audio": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "directory": "/Print",
+    "fileNameStem": "Mix",
+    "busId": "B",
+    "sampleRateHz": 48000,
+    "format": "wav",
+    "encoding": "pcm_s24",
+    "collision": "keep_both",
+    "tail": "trim"
+  },
+  "studio.render_preview": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "directory": "/Print",
+    "busId": "B",
+    "sampleRateHz": 48000,
+    "firstNanosecond": 0,
+    "lastNanosecond": 8000000000,
+    "lifetimeSeconds": 600
+  },
+  "studio.render_stems": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "revision": 7,
+    "directory": "/Print",
+    "fileNameStem": "Band",
+    "trackIds": [
+      "T1",
+      "T2"
+    ],
+    "sampleRateHz": 48000,
+    "format": "wav",
+    "encoding": "pcm_s24",
+    "collision": "keep_both",
+    "tail": "extend",
+    "maximumTailSeconds": 3
+  },
+  "studio.get_render_status": {
+    "controlId": "K",
+    "projectEpoch": "P",
+    "operationId": "O",
+    "artifactOffset": 0,
+    "candidateOffset": 0,
+    "warningOffset": 0,
+    "renderLimit": 16
+  }
+}

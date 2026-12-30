@@ -1,0 +1,4 @@
+interface:
+  display_name: "插件与混音"
+  short_description: "核对信号路径、插件实例和自动化，调整推子并检查参数回读 · Sonic Vein Studio"
+  default_prompt: "$sonicvein-mix-assistant 只查看房间轨的编组、推子与音量自动化，列出改到 −9 dB 会影响的对象。"

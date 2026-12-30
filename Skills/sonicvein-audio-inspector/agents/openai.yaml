@@ -1,0 +1,4 @@
+interface:
+  display_name: "录音与音频检查"
+  short_description: "核对录音导入与共同起点，查看波形、电平和音频分析结果 · Sonic Vein Studio"
+  default_prompt: "$sonicvein-audio-inspector 查看指定军鼓片段开头一秒，区分没有数据、静音和峰值，保留原位置。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "试听与文件交付"
+  short_description: "安排总线试听、正式混音与分轨输出，核验任务、产物和警告 · Sonic Vein Studio"
+  default_prompt: "$sonicvein-delivery 先列出主输出前 20 秒的试听计划，标明总线、目录和保留时间，暂不写文件。"

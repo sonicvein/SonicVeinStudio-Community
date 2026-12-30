@@ -8,6 +8,12 @@ Welcome to the Sonic Vein Studio user and developer community for bug reports, f
 >
 > **Sonic Vein Studio is closed source.** This repository contains only community materials and feedback tools, not product source code. Its public availability grants no license to the product source code, trademarks or other product assets.
 
+## [MCP 与 AI 助手 / MCP & AI assistants](MCP/)
+
+[初次连接 / Connect](MCP/QuickStart/) · [6 套官方 Skills / Official skills](Skills/) · [提示词库 / Prompts](Prompts/) · [实战 / Workshops](MCP/Examples/) · [55 项工具 / Tools](MCP/ToolReference/)
+
+先让助手只读核对工程，再在副本里完成第一次编辑。Start with a read-only check and try your first edit in a copy.
+
 ## 参与社区 / Participate
 
 - [报告 Bug / Report a bug](https://github.com/sonicvein/SonicVeinStudio-Community/issues/new/choose)：提交可复现的问题、崩溃或异常行为。Report reproducible issues, crashes or unexpected behavior.
